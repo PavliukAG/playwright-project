@@ -37,7 +37,7 @@ test('check Java page', async({page})=>{
 
 test('check the color of names', async({page})=>{
   await page.goto(envBaseUrl.production.home);
-  const element =page.locator(`//a/*[text()='Playwright']`);
+  const element =page.locator(`//a/*[text()='Playwright for Java']`);
   const colorBefore = await element.evaluate(
     (el) => getComputedStyle(el).color
   );
